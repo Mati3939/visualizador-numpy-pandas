@@ -5,9 +5,8 @@ Repo afectado: `vscode-animador-topd` (no el Visualizador; acá vive sólo el sp
 
 ## Motivación
 
-La extensión ya está empaquetada como `.vsix` e instalada. Matías se la va a
-mostrar **en vivo** a la profesora del curso: la maneja él, no se la instala
-ella. Eso decide las prioridades: todo lo que se ve mientras se recorre un
+La extensión ya está empaquetada como `.vsix` e instalada. Matías la va a
+mostrar **en vivo** en clase: la maneja él, nadie más la instala. Eso decide las prioridades: todo lo que se ve mientras se recorre un
 paso a paso importa; nada de guías de instalación.
 
 Del recorrido por el código salieron tres frentes.
