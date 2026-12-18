@@ -15,7 +15,7 @@
 - Bloques `for`/`if`/`with` se tratan como una sola sentencia top-level (heredado del runner de la Fase 1, sin cambios en esta fase).
 - API real confirmada por el spike: `await api.kernels.getKernel(uri)` devuelve el kernel directamente; `kernel.executeCode(code, token)` es un `AsyncGenerator` que entrega una `Output` a la vez, cada una con `.items: [{mime, data}]`.
 - `js/core.js` y `css/app.css` se vendorean **tal cual** (sin fork) — cualquier ajuste necesario para que funcionen en un Webview (ver Tarea 1) se hace en HTML/JS nuevo alrededor, nunca editando esos dos archivos.
-- Commits cortos, en español, a nombre de "Matías Pino" <matiaspino508@gmail.com>, sin co-author de Claude, sin `git push` sin su OK explícito.
+- Commits cortos, en español, a nombre de "Matías Pino", sin co-author de Claude, sin `git push` sin su OK explícito.
 
 ## Alcance de este plan
 

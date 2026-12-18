@@ -13,7 +13,7 @@
 - v1 solo anima DataFrame/Series; NumPy queda para v2 (spec: "Fuera de alcance (v1)").
 - "Animar celda" reemplazará la corrida normal de la celda, no se ejecutará además de ella (spec: "Enfoque general") — no aplica a este plan todavía, pero condiciona el diseño de `_pasos`.
 - Bloques `for`/`if`/`with` se tratan como una sola sentencia top-level, sin bajar a sub-bloques (spec: "Errores y casos borde").
-- Commits cortos, en español, a nombre de "Matías Pino" <matiaspino508@gmail.com>, sin co-author de Claude, sin `git push` sin su OK explícito (CLAUDE.md del proyecto).
+- Commits cortos, en español, a nombre de "Matías Pino", sin co-author de Claude, sin `git push` sin su OK explícito (CLAUDE.md del proyecto).
 
 ## Alcance de este plan
 
@@ -42,7 +42,7 @@ mkdir -p "c:/Claude/Visualizador TOPD/vscode-animador-topd/python/tests"
 cd "c:/Claude/Visualizador TOPD/vscode-animador-topd"
 git init
 git config user.name "Matías Pino"
-git config user.email "matiaspino508@gmail.com"
+git config user.email "<tu-correo>"
 ```
 
 Contenido de `vscode-animador-topd/.gitignore`:
